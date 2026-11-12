@@ -22,10 +22,10 @@ I'm passionate about Digital Electronics, RTL Design, Verilog HDL and FPGA-based
 
 ## 📂 My Projects
 
-| FPGA Digital Clock | Verilog, Vivado |
-| Morse Code Transmitter | FPGA, Verilog |
-| Elevator Controller | Verilog, FSM |
-
+- FPGA based Digital clock using verilog HDL
+- FPGA based Elevator controller (verilog)
+- Morse code transmitter through FPGA
+  
 ## 🌱 Currently Learning
 - RTL Design
 - Digital Design Verification
@@ -35,7 +35,7 @@ I'm passionate about Digital Electronics, RTL Design, Verilog HDL and FPGA-based
 ## 🤝 Connect With Me
 
 - GitHub: https://github.com/shaik020305
-- LinkedIn: Add your LinkedIn URL
+
 
 ---
 ⭐ Learning every day, building projects and growing as an engineer!
