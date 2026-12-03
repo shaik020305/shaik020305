@@ -24,7 +24,7 @@ I'm passionate about Digital Electronics, RTL Design, Verilog HDL and FPGA-based
 
 - FPGA based Digital clock using verilog HDL
 - FPGA based Elevator controller (verilog)
-- Morse code transmitter through FPGA
+- FPGA based morse code translator and scrolling
   
 ## 🌱 Currently Learning
 - RTL Design
